@@ -37,11 +37,11 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 backdrop-blur-md py-3 shadow-md border-b border-secondary/10' : 'bg-transparent py-5'}`}>
+    <nav className={`fixed top-0 inset-x-0 z-50 bg-white border-b transition-all duration-300 ${scrolled ? 'py-2 shadow-md border-secondary/10' : 'py-3 border-zinc-100'}`}>
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex justify-between items-center">
           <Link to="/" className="flex items-center space-x-3 group">
-            <img src="/logo.png" alt="Swastik Properties Logo" className="h-12 md:h-16 w-auto transition-transform duration-300 group-hover:scale-105" />
+            <img src="/logo.png" alt="Swastik Properties Logo" className="h-9 md:h-11 w-auto transition-transform duration-300 group-hover:scale-105" />
           </Link>
 
           {/* Desktop Nav */}
@@ -95,7 +95,7 @@ const Navbar = () => {
       </div>
 
       {/* Mobile Nav */}
-      <div className={`md:hidden absolute w-full bg-white/95 backdrop-blur-xl transition-all duration-300 overflow-hidden ${isOpen ? 'max-h-[100vh] border-b border-secondary/10 shadow-xl' : 'max-h-0'}`}>
+      <div className={`md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-xl transition-all duration-300 overflow-hidden ${isOpen ? 'max-h-[100vh] border-b border-secondary/10 shadow-xl' : 'max-h-0'}`}>
         <div className="flex flex-col p-6 space-y-6">
           {navLinks.map((link) => {
             const toPath = link.targetPath || link.path;

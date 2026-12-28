@@ -50,7 +50,7 @@ const Home = () => {
   return (
     <div className="overflow-hidden bg-[#FDFDFD]">
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-24 md:pt-24">
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
           <img
